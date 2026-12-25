@@ -1,0 +1,78 @@
+Thu Dec 24 22:00:22 PST 2026
+CLEAN COPY: run in a new empty folder, outputs compared byte by byte
+exit code 0
+identical: checks.txt
+identical: table1_against_print.tsv
+identical: instrument_tests.tsv
+
+MISSING INPUT
+Error: Input missing: <folder>/empty/aging_growth_data.dta
+Execution halted
+
+PLANTED: GDP per person ends in 2013, not 2014
+exit code 1
+FAIL  MAIN NUMBER, Table 1 panel A column 4, coefficient: 0.7861710 against 0.773 printed
+FAIL  panel A column 5, aging_coefficient: 1.6870473 against 1.703 printed
+FAIL  panel A column 5, aging_error: 0.4048882 against 0.411 printed
+FAIL  panel A column 8, aging_coefficient: 1.1574666 against 1.186 printed
+FAIL  panel A column 8, aging_error: 0.4498965 against 0.458 printed
+FAIL  Table 1, aging_coefficient as printed: 1 of 24; not: A1 0.35684 against 0.335, A2 1.01821 against 1.036, A3 1.14826 against 1.162, A4 0.78617 against 0.773, A5 1.68
+FAIL  Table 1, aging_error as printed: 6 of 24; not: A1 0.20666 against 0.210, A2 0.25587 against 0.257, A5 0.40489 against 0.411, A6 0.34071 against 0.352, A7 0.33541 ag
+FAIL  Table 1, initial_gdp_coefficient as printed: 0 of 18; not: A2 -0.14496 against -0.153, A3 -0.12899 against -0.138, A4 -0.14959 against -0.156, A5 -0.18284 against -
+FAIL  Table 1, initial_gdp_error as printed: 8 of 18; not: A2 0.03830 against 0.039, A4 0.04547 against 0.046, A7 0.07120 against 0.072, A8 0.09048 against 0.092, B7 0.07
+FAIL  Table 1, overid_p as printed: 3 of 6; not: A5 0.53607 against 0.51, A8 0.39510 against 0.44, B5 0.64017 against 0.63
+FAIL  Table 1, stars at 1, 5 and 10 percent: 39 of 42; not: A1 aging_coefficient 1 against 0, A7 initial_gdp_coefficient 2 against 3, A8 aging_coefficient 2 against 3
+FAIL  footnote 4, column 4 without Equatorial Guinea: 0.6253656 (0.2884208), 168 countries, against 0.615 (0.290) printed
+
+PLANTED: log population left out of the controls
+exit code 1
+FAIL  MAIN NUMBER, Table 1 panel A column 4, coefficient: 0.7601598 against 0.773 printed
+FAIL  main number, standard error: 0.3151125 against 0.322 printed
+FAIL  panel A column 5, aging_error: 0.4171664 against 0.411 printed
+FAIL  panel A column 8, aging_coefficient: 1.1054273 against 1.186 printed
+FAIL  panel A column 8, aging_error: 0.4772663 against 0.458 printed
+FAIL  Table 1, aging_coefficient as printed: 11 of 24; not: A3 1.17599 against 1.162, A4 0.76016 against 0.773, A7 -0.05896 against 0.042, A8 1.10543 against 1.186, B4 0.
+FAIL  Table 1, aging_error as printed: 10 of 24; not: A3 0.26914 against 0.276, A4 0.31511 against 0.322, A5 0.41717 against 0.411, A7 0.33650 against 0.346, A8 0.47727 a
+FAIL  Table 1, initial_gdp_coefficient as printed: 3 of 18; not: A3 -0.14082 against -0.138, A4 -0.14649 against -0.156, A5 -0.17904 against -0.190, A7 -0.20047 against -
+FAIL  Table 1, initial_gdp_error as printed: 5 of 18; not: A3 0.04001 against 0.042, A4 0.04415 against 0.046, A5 0.04429 against 0.045, A7 0.07082 against 0.072, A8 0.09
+FAIL  Table 1, first_stage_F as printed: 0 of 6; not: A5 19.15216 against 19.36, A8 5.83700 against 7.38, B5 26.81674 against 26.77, B8 8.29152 against 8.01, C5 19.81181 
+FAIL  Table 1, overid_p as printed: 0 of 6; not: A5 0.52334 against 0.51, A8 0.31546 against 0.44, B5 0.64041 against 0.63, B8 0.22584 against 0.38, C5 0.68271 against 0.
+FAIL  Table 1, stars at 1, 5 and 10 percent: 37 of 42; not: A8 aging_coefficient 2 against 3, B7 initial_gdp_coefficient 3 against 2, B8 aging_coefficient 0 against 1, C4
+FAIL  footnote 4, column 4 without Equatorial Guinea: 0.6148830 (0.2867360), 168 countries, against 0.615 (0.290) printed
+
+PLANTED: the sixth birth rate left out
+exit code 0
+FAIL  panel A column 5, aging_coefficient: 1.6701471 against 1.703 printed
+FAIL  panel A column 5, aging_error: 0.4161837 against 0.411 printed
+FAIL  panel A column 8, aging_coefficient: 1.0473973 against 1.186 printed
+FAIL  panel A column 8, aging_error: 0.4929821 against 0.458 printed
+FAIL  Table 1, aging_coefficient as printed: 18 of 24; not: A5 1.67015 against 1.703, A8 1.04740 against 1.186, B5 0.10018 against 0.103, B8 0.05076 against 0.059, C5 0.8
+FAIL  Table 1, aging_error as printed: 19 of 24; not: A5 0.41618 against 0.411, A8 0.49298 against 0.458, B8 0.04031 against 0.035, C5 0.43636 against 0.453, C8 0.42626 a
+FAIL  Table 1, initial_gdp_coefficient as printed: 13 of 18; not: A5 -0.18862 against -0.190, A8 -0.25358 against -0.260, B5 -0.18673 against -0.188, B8 -0.18799 against 
+FAIL  Table 1, initial_gdp_error as printed: 13 of 18; not: A8 0.08943 against 0.092, B5 0.04654 against 0.046, B8 0.08663 against 0.089, C5 0.03620 against 0.037, C8 0.0
+FAIL  Table 1, first_stage_F as printed: 0 of 6; not: A5 22.65895 against 19.36, A8 13.89790 against 7.38, B5 29.58517 against 26.77, B8 16.52498 against 8.01, C5 23.3104
+FAIL  Table 1, overid_p as printed: 0 of 6; not: A5 0.73221 against 0.51, A8 0.44893 against 0.44, B5 0.81149 against 0.63, B8 0.26691 against 0.38, C5 0.49519 against 0.
+FAIL  Table 1, stars at 1, 5 and 10 percent: 38 of 42; not: A8 aging_coefficient 2 against 3, B8 aging_coefficient 0 against 1, C5 aging_coefficient 2 against 1, C5 initi
+
+PLANTED: small-sample factor added to the errors of two-stage least squares
+exit code 0
+FAIL  panel A column 5, aging_error: 0.4322579 against 0.411 printed
+FAIL  panel A column 8, aging_error: 0.5422672 against 0.458 printed
+FAIL  Table 1, aging_error as printed: 18 of 24; not: A5 0.43226 against 0.411, A8 0.54227 against 0.458, B5 0.02410 against 0.023, B8 0.04083 against 0.035, C5 0.47659 a
+FAIL  Table 1, initial_gdp_error as printed: 12 of 18; not: A5 0.04729 against 0.045, A8 0.10937 against 0.092, B5 0.04870 against 0.046, B8 0.10520 against 0.089, C5 0.0
+FAIL  Table 1, stars at 1, 5 and 10 percent: 38 of 42; not: A8 aging_coefficient 2 against 3, A8 initial_gdp_coefficient 2 against 3, B8 aging_coefficient 0 against 1, B8
+
+PLANTED: region dummies with two regions merged
+exit code 1
+FAIL  MAIN NUMBER, Table 1 panel A column 4, coefficient: 1.2339139 against 0.773 printed
+FAIL  main number, standard error: 0.3008573 against 0.322 printed
+FAIL  panel A column 5, aging_coefficient: 2.3753878 against 1.703 printed
+FAIL  panel A column 5, aging_error: 0.4242331 against 0.411 printed
+FAIL  Table 1, aging_coefficient as printed: 18 of 24; not: A4 1.23391 against 0.773, A5 2.37539 against 1.703, B4 0.09712 against 0.065, B5 0.13800 against 0.103, C4 0.6
+FAIL  Table 1, aging_error as printed: 18 of 24; not: A4 0.30086 against 0.322, A5 0.42423 against 0.411, B4 0.01975 against 0.024, B5 0.02165 against 0.023, C4 0.25847 a
+FAIL  Table 1, initial_gdp_coefficient as printed: 12 of 18; not: A4 -0.11119 against -0.156, A5 -0.17658 against -0.190, B4 -0.13847 against -0.167, B5 -0.17874 against 
+FAIL  Table 1, initial_gdp_error as printed: 14 of 18; not: A4 0.04735 against 0.046, A5 0.04665 against 0.045, B4 0.05062 against 0.048, B5 0.04829 against 0.046
+FAIL  Table 1, first_stage_F as printed: 3 of 6; not: A5 23.74353 against 19.36, B5 41.91932 against 26.77, C5 26.15800 against 19.95
+FAIL  Table 1, overid_p as printed: 3 of 6; not: A5 0.27658 against 0.51, B5 0.42291 against 0.63, C5 0.48344 against 0.62
+FAIL  Table 1, stars at 1, 5 and 10 percent: 37 of 42; not: A4 aging_coefficient 3 against 2, A4 initial_gdp_coefficient 2 against 3, C4 aging_coefficient 2 against 0, C4
+FAIL  footnote 4, column 4 without Equatorial Guinea: 1.1312275 (0.2875844), 168 countries, against 0.615 (0.290) printed

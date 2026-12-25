@@ -1,0 +1,34 @@
+FIXED BEFORE ANY RUN
+Clock: Thu Dec 24 21:59:11 PST 2026
+Study: Acemoglu and Restrepo (2017), Secular Stagnation? The Effect of Aging on Economic Growth in the Age of Automation.
+
+Main number: Table 1, panel A, column 4, coefficient on the change in the ratio of old to young workers from 1990 to 2015: 0.773,
+standard error 0.322, 169 countries. Read on the page image of the working paper (NBER 23077, page 3) before this file was written.
+
+Match rule, word for word from the plan: "0.773 rounds as printed."
+In code: the coefficient printed with three decimals is the text 0.773.
+
+Test that must fail: "the same column without the region dummies." (plan)
+Added here: the main column with errors that are not robust must not give 0.322; the main column with no factor n/(n-k) is reported.
+
+Stop: the count is not 169 or 35.
+
+Other checks, not part of the match rule: every coefficient, standard error, first-stage F, overidentification p-value, count and star
+of Table 1 as printed; the coefficient and error of footnote 4 (column 4 without Equatorial Guinea, 0.615 and 0.290).
+A difference is written as FAIL and stays. The program ends with an error code only if the main number, its standard error, a count or a
+test that must fail goes wrong. Other FAIL lines do not change the exit code.
+
+Choices the code leaves open, settled now:
+1. Robust error of regress: factor n/(n-k). Of ivreg2 with option r and no option small: no factor.
+2. First-stage F: the paper does not say which statistic. ivreg2 with r shows the Kleibergen-Paap Wald F first; with one instrumented
+   variable it is the robust F of the instruments with factor (n-k)/n. That is the one compared. The Cragg-Donald F is written beside it.
+3. Overidentification p-value: Hansen J of ivreg2 with r, from two-step GMM on the variables left after partial(), chi-squared with 5 degrees of freedom.
+4. Six birth rate variables as in the code (1960-1965 to 1985-1990). The paper names 1960, 1965, ..., 1980.
+5. GDP per person ends in 2014 as in the code. The paper says 2015.
+6. gen without a type stores single precision in Stata. New variables are rounded to single precision here too.
+7. Stars: the paper gives no rule. Taken as 1, 5 and 10 percent, t distribution for regress and normal for ivreg2.
+8. Omitted region: the first in alphabetical order, as in Stata. It does not touch the numbers of the table.
+9. sample_oecd==1: the other rows are blank, not zero. A blank is not equal to 1, so the test gives 35 rows.
+
+Already seen of the result: all printed numbers of Table 1 and the text, the do-file, and the names, types and blank counts of the data file.
+No regression was run. Table 2 is outside the plan and is not translated. The optional tier from public sources has no go and is not done.

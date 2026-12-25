@@ -1,0 +1,19 @@
+PASS  MAIN NUMBER, Table 1 panel A column 4, coefficient: 0.7734346 against 0.773 printed
+PASS  main number, standard error: 0.3222392 against 0.322 printed
+PASS  observations, all 24 columns: 169 and 35 against 169 and 35 printed (columns 1 to 5, then 6 to 8)
+PASS  panel A column 5, aging_coefficient: 1.7025702 against 1.703 printed
+PASS  panel A column 5, aging_error: 0.4112873 against 0.411 printed
+PASS  panel A column 8, aging_coefficient: 1.1858025 against 1.186 printed
+PASS  panel A column 8, aging_error: 0.4582994 against 0.458 printed
+PASS  Table 1, aging_coefficient as printed: 24 of 24
+PASS  Table 1, aging_error as printed: 24 of 24
+PASS  Table 1, initial_gdp_coefficient as printed: 18 of 18
+PASS  Table 1, initial_gdp_error as printed: 18 of 18
+PASS  Table 1, first_stage_F as printed: 6 of 6
+PASS  Table 1, overid_p as printed: 6 of 6
+PASS  Table 1, stars at 1, 5 and 10 percent: 42 of 42
+PASS  footnote 4, column 4 without Equatorial Guinea: 0.6146328 (0.2903413), 168 countries, against 0.615 (0.290) printed
+PASS  must fail: column 4 without the region dummies: 1.1615051, does not pass the rule for 0.773
+PASS  must fail: column 4 with errors that are not robust: 0.2930832, printed 0.322
+INFO  column 4, robust error without the factor n/(n-k): 0.3115757, printed 0.322
+INFO  variables in double in place of single precision: largest change of any number of the table 4.3e-06

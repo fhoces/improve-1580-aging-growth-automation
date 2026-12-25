@@ -1,0 +1,14 @@
+choice	what was done	place in the paper or the code	effect
+Robust error of least squares	factor n/(n-k), as the Stata command regress with option r	pp_tables.do lines 32 to 45, 67 to 80, 103 to 116	without the factor the main error is 0.3116, not 0.322
+Robust error of two-stage least squares	no small-sample factor, as ivreg2 with r and without the option small	pp_tables.do lines 40, 47, 75, 82, 111, 118	all six columns agree with print
+First-stage F	the robust F (Kleibergen-Paap Wald F) of the six instruments; the paper does not say which F it prints	Table 1, row First-stage F statistic	all six agree with print; the Cragg-Donald F is in out/instrument_tests.tsv and does not agree
+Overidentification test	Hansen J from two-step GMM, chi-squared with 5 degrees of freedom; the paper does not name the test	Table 1, row Overidentification test p-value	all six agree with print
+Instruments	six birth rate variables, 1960-1965 to 1985-1990, as in the code; the table notes name 1960, 1965, ..., 1980	pp_tables.do line 14; notes of Table 1	columns 5 and 8 only
+Last year of GDP	2014, as in the code; the paper writes 2015; the file has no GDP for 2015	pp_tables.do lines 22, 57, 93	all columns
+Option partial()	population, initial age structure, regions and the constant are taken out of all variables first, as in the code	pp_tables.do lines 41, 48, 76, 83, 112, 119	none on the coefficients
+Single precision	new variables are rounded to single precision, as the Stata command gen does	pp_tables.do lines 20 to 26, 55 to 61, 92 to 97	at most 0.000005 on any number of the table
+Omitted region	the first in alphabetical order (AFR), as in Stata	pp_tables.do lines 29, 64, 100	none on the numbers of the table
+OECD sample	rows with sample_oecd equal to 1; the other rows are blank in the file	pp_tables.do lines 43 to 48	35 countries
+Stars	1, 5 and 10 percent; t distribution for least squares, normal for two-stage least squares; the notes give no rule	Table 1	42 of 42 agree with print
+Blanks	the program stops if a variable in use is blank; none is	our addition	none
+Variables not used	lpop1970 and sample_pwt are made in the code and used in no regression of Table 1; not translated	pp_tables.do lines 21, 28	none

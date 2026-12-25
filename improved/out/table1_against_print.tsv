@@ -1,0 +1,121 @@
+panel	column	item	printed	ours	agrees	stars	our_stars	stars_agree
+A	1	aging_coefficient	0.335	0.3354975	TRUE	0	0	TRUE
+A	1	aging_error	0.210	0.2097485	TRUE			
+A	1	observations	169	169.0000000	TRUE			
+A	2	aging_coefficient	1.036	1.0356155	TRUE	3	3	TRUE
+A	2	aging_error	0.257	0.2565477	TRUE			
+A	2	observations	169	169.0000000	TRUE			
+A	2	initial_gdp_coefficient	-0.153	-0.1534511	TRUE	3	3	TRUE
+A	2	initial_gdp_error	0.039	0.0385160	TRUE			
+A	3	aging_coefficient	1.162	1.1615051	TRUE	3	3	TRUE
+A	3	aging_error	0.276	0.2764693	TRUE			
+A	3	observations	169	169.0000000	TRUE			
+A	3	initial_gdp_coefficient	-0.138	-0.1375982	TRUE	3	3	TRUE
+A	3	initial_gdp_error	0.042	0.0419910	TRUE			
+A	4	aging_coefficient	0.773	0.7734346	TRUE	2	2	TRUE
+A	4	aging_error	0.322	0.3222392	TRUE			
+A	4	observations	169	169.0000000	TRUE			
+A	4	initial_gdp_coefficient	-0.156	-0.1555251	TRUE	3	3	TRUE
+A	4	initial_gdp_error	0.046	0.0457197	TRUE			
+A	5	aging_coefficient	1.703	1.7025702	TRUE	3	3	TRUE
+A	5	aging_error	0.411	0.4112873	TRUE			
+A	5	observations	169	169.0000000	TRUE			
+A	5	initial_gdp_coefficient	-0.190	-0.1898141	TRUE	3	3	TRUE
+A	5	initial_gdp_error	0.045	0.0449963	TRUE			
+A	5	first_stage_F	19.36	19.3647019	TRUE			
+A	5	overid_p	0.51	0.5098259	TRUE			
+A	6	aging_coefficient	-0.262	-0.2624197	TRUE	0	0	TRUE
+A	6	aging_error	0.352	0.3519943	TRUE			
+A	6	observations	35	35.0000000	TRUE			
+A	7	aging_coefficient	0.042	0.0416398	TRUE	0	0	TRUE
+A	7	aging_error	0.346	0.3463536	TRUE			
+A	7	observations	35	35.0000000	TRUE			
+A	7	initial_gdp_coefficient	-0.205	-0.2045748	TRUE	3	3	TRUE
+A	7	initial_gdp_error	0.072	0.0720779	TRUE			
+A	8	aging_coefficient	1.186	1.1858025	TRUE	3	3	TRUE
+A	8	aging_error	0.458	0.4582994	TRUE			
+A	8	observations	35	35.0000000	TRUE			
+A	8	initial_gdp_coefficient	-0.260	-0.2603223	TRUE	3	3	TRUE
+A	8	initial_gdp_error	0.092	0.0924387	TRUE			
+A	8	first_stage_F	7.38	7.3784211	TRUE			
+A	8	overid_p	0.44	0.4391627	TRUE			
+B	1	aging_coefficient	0.042	0.0416212	TRUE	3	3	TRUE
+B	1	aging_error	0.015	0.0145341	TRUE			
+B	1	observations	169	169.0000000	TRUE			
+B	2	aging_coefficient	0.090	0.0902392	TRUE	3	3	TRUE
+B	2	aging_error	0.017	0.0174814	TRUE			
+B	2	observations	169	169.0000000	TRUE			
+B	2	initial_gdp_coefficient	-0.167	-0.1667080	TRUE	3	3	TRUE
+B	2	initial_gdp_error	0.038	0.0379231	TRUE			
+B	3	aging_coefficient	0.092	0.0918658	TRUE	3	3	TRUE
+B	3	aging_error	0.018	0.0180251	TRUE			
+B	3	observations	169	169.0000000	TRUE			
+B	3	initial_gdp_coefficient	-0.157	-0.1572629	TRUE	3	3	TRUE
+B	3	initial_gdp_error	0.045	0.0447564	TRUE			
+B	4	aging_coefficient	0.065	0.0654025	TRUE	3	3	TRUE
+B	4	aging_error	0.024	0.0238170	TRUE			
+B	4	observations	169	169.0000000	TRUE			
+B	4	initial_gdp_coefficient	-0.167	-0.1667395	TRUE	3	3	TRUE
+B	4	initial_gdp_error	0.048	0.0478655	TRUE			
+B	5	aging_coefficient	0.103	0.1025176	TRUE	3	3	TRUE
+B	5	aging_error	0.023	0.0229337	TRUE			
+B	5	observations	169	169.0000000	TRUE			
+B	5	initial_gdp_coefficient	-0.188	-0.1880715	TRUE	3	3	TRUE
+B	5	initial_gdp_error	0.046	0.0463342	TRUE			
+B	5	first_stage_F	26.77	26.7726936	TRUE			
+B	5	overid_p	0.63	0.6345328	TRUE			
+B	6	aging_coefficient	0.017	0.0173935	TRUE	0	0	TRUE
+B	6	aging_error	0.046	0.0462161	TRUE			
+B	6	observations	35	35.0000000	TRUE			
+B	7	aging_coefficient	0.001	0.0014293	TRUE	0	0	TRUE
+B	7	aging_error	0.034	0.0341502	TRUE			
+B	7	observations	35	35.0000000	TRUE			
+B	7	initial_gdp_coefficient	-0.193	-0.1925515	TRUE	2	2	TRUE
+B	7	initial_gdp_error	0.079	0.0787533	TRUE			
+B	8	aging_coefficient	0.059	0.0592757	TRUE	1	1	TRUE
+B	8	aging_error	0.035	0.0345054	TRUE			
+B	8	observations	35	35.0000000	TRUE			
+B	8	initial_gdp_coefficient	-0.187	-0.1872035	TRUE	2	2	TRUE
+B	8	initial_gdp_error	0.089	0.0889092	TRUE			
+B	8	first_stage_F	8.01	8.0073886	TRUE			
+B	8	overid_p	0.38	0.3840447	TRUE			
+C	1	aging_coefficient	0.051	0.0513751	TRUE	0	0	TRUE
+C	1	aging_error	0.210	0.2099173	TRUE			
+C	1	observations	169	169.0000000	TRUE			
+C	2	aging_coefficient	0.950	0.9496325	TRUE	3	3	TRUE
+C	2	aging_error	0.238	0.2378166	TRUE			
+C	2	observations	169	169.0000000	TRUE			
+C	2	initial_gdp_coefficient	-0.136	-0.1356728	TRUE	3	3	TRUE
+C	2	initial_gdp_error	0.022	0.0220209	TRUE			
+C	3	aging_coefficient	1.028	1.0284966	TRUE	3	3	TRUE
+C	3	aging_error	0.282	0.2822756	TRUE			
+C	3	observations	169	169.0000000	TRUE			
+C	3	initial_gdp_coefficient	-0.127	-0.1265501	TRUE	3	3	TRUE
+C	3	initial_gdp_error	0.024	0.0238537	TRUE			
+C	4	aging_coefficient	0.215	0.2149428	TRUE	0	0	TRUE
+C	4	aging_error	0.259	0.2593567	TRUE			
+C	4	observations	169	169.0000000	TRUE			
+C	4	initial_gdp_coefficient	-0.077	-0.0773685	TRUE	2	2	TRUE
+C	4	initial_gdp_error	0.031	0.0312565	TRUE			
+C	5	aging_coefficient	0.809	0.8089693	TRUE	1	1	TRUE
+C	5	aging_error	0.453	0.4534686	TRUE			
+C	5	observations	169	169.0000000	TRUE			
+C	5	initial_gdp_coefficient	-0.095	-0.0947802	TRUE	2	2	TRUE
+C	5	initial_gdp_error	0.037	0.0371819	TRUE			
+C	5	first_stage_F	19.95	19.9450911	TRUE			
+C	5	overid_p	0.62	0.6176025	TRUE			
+C	6	aging_coefficient	-0.151	-0.1511312	TRUE	0	0	TRUE
+C	6	aging_error	0.294	0.2935322	TRUE			
+C	6	observations	35	35.0000000	TRUE			
+C	7	aging_coefficient	0.009	0.0089705	TRUE	0	0	TRUE
+C	7	aging_error	0.285	0.2849500	TRUE			
+C	7	observations	35	35.0000000	TRUE			
+C	7	initial_gdp_coefficient	-0.259	-0.2587416	TRUE	3	3	TRUE
+C	7	initial_gdp_error	0.057	0.0568196	TRUE			
+C	8	aging_coefficient	0.373	0.3731494	TRUE	0	0	TRUE
+C	8	aging_error	0.463	0.4629918	TRUE			
+C	8	observations	35	35.0000000	TRUE			
+C	8	initial_gdp_coefficient	-0.256	-0.2558882	TRUE	3	3	TRUE
+C	8	initial_gdp_error	0.054	0.0541596	TRUE			
+C	8	first_stage_F	8.06	8.0558101	TRUE			
+C	8	overid_p	0.10	0.1008935	TRUE			

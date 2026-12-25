@@ -1,0 +1,11 @@
+__pycache__/
+.Rhistory
+.RData
+.DS_Store
+*.pdf
+*.zip
+*.rar
+*.dta
+*.do
+improved/inputs/*
+!improved/inputs/SOURCES.tsv

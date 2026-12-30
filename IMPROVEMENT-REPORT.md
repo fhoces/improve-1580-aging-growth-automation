@@ -5,8 +5,8 @@
 | Study | Secular Stagnation? The Effect of Aging on Economic Growth in the Age of Automation |
 | Authors | Daron Acemoglu and Pascual Restrepo, 2017 |
 | Version used | NBER Working Paper 23077, January 2017, http://www.nber.org/papers/w23077. Published in American Economic Review 107(5), 174-179, https://doi.org/10.1257/aer.p20171101 |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 6 of 7: the main result runs again with free software from the authors' processed data; marks "our translation; the authors' processed data" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 5 of 6: the main result runs again with free software from the authors' processed data; marks "our translation; the authors' processed data" |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 2.33 dollars at API list prices: 1.32 for the searches, the code and its checks and 1.01 for the second check and this repository |
